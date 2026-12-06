@@ -18,7 +18,6 @@ set(ENABLED_GEMS
     StartingPointInput
     TextureAtlas
     WhiteBox
-    DiffuseProbeGrid
     Compression
     WarehouseAssets
     ROS2

@@ -57,128 +57,6 @@
         }
     },
     "Entities": {
-        "Entity_[11595049539299]": {
-            "Id": "Entity_[11595049539299]",
-            "Name": "GI",
-            "Components": {
-                "AZ::Render::EditorDiffuseProbeGridComponent": {
-                    "$type": "AZ::Render::EditorDiffuseProbeGridComponent",
-                    "Id": 18203751624908742752,
-                    "Controller": {
-                        "Configuration": {
-                            "ProbeSpacing": [
-                                0.5,
-                                0.5,
-                                0.5
-                            ],
-                            "Extents": [
-                                10.0,
-                                10.0,
-                                10.0
-                            ],
-                            "NumRaysPerProbe": 0,
-                            "EdgeBlendIbl": false,
-                            "TransparencyMode": 0,
-                            "EmissiveMultiplier": 5.400000095367432,
-                            "EditorMode": 2,
-                            "RuntimeMode": 2,
-                            "BakedIrradianceTextureRelativePath": "DiffuseProbeGrids/GI_C092EE63-F1F9-43CC-93B5-19168F3EEADA_Irradiance_lutrgba16f.dds",
-                            "BakedDistanceTextureRelativePath": "DiffuseProbeGrids/GI_9A063636-4E64-4E87-8052-E1427ED3EC2C_Distance_lutrg32f.dds",
-                            "BakedProbeDataTextureRelativePath": "DiffuseProbeGrids/GI_4C638236-E6F7-413A-B1DF-26DA87A6CDC0_ProbeData_lutrgba16f.dds",
-                            "BakedIrradianceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{29953D53-23E4-5531-887F-AB40679D0863}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/gi_c092ee63-f1f9-43cc-93b5-19168f3eeada_irradiance_lutrgba16f.dds.streamingimage"
-                            },
-                            "BakedDistanceTextureAsset": {
-                                "assetId": {
-                                    "guid": "{85612DC4-1C86-566E-8597-8F58DC6A9E48}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/gi_9a063636-4e64-4e87-8052-e1427ed3ec2c_distance_lutrg32f.dds.streamingimage"
-                            },
-                            "BakedProbeDataTextureAsset": {
-                                "assetId": {
-                                    "guid": "{DED18FF6-0881-5323-A25F-716F78F8CBBF}",
-                                    "subId": 1000
-                                },
-                                "assetHint": "diffuseprobegrids/gi_4c638236-e6f7-413a-b1df-26da87a6cdc0_probedata_lutrgba16f.dds.streamingimage"
-                            },
-                            "VisualizationSphereRadius": 0.25
-                        }
-                    },
-                    "probeSpacingX": 0.5,
-                    "probeSpacingY": 0.5,
-                    "probeSpacingZ": 0.5,
-                    "numRaysPerProbe": 0,
-                    "edgeBlendIbl": false,
-                    "transparencyMode": 0,
-                    "emissiveMultiplier": 5.400000095367432,
-                    "editorMode": 2,
-                    "runtimeMode": 2,
-                    "visualizationSphereRadius": 0.25
-                },
-                "EditorBoxShapeComponent": {
-                    "$type": "EditorBoxShapeComponent",
-                    "Id": 820970249172800358,
-                    "BoxShape": {
-                        "Configuration": {
-                            "Dimensions": [
-                                10.0,
-                                10.0,
-                                10.0
-                            ]
-                        }
-                    }
-                },
-                "EditorDisabledCompositionComponent": {
-                    "$type": "EditorDisabledCompositionComponent",
-                    "Id": 9000746657619121606
-                },
-                "EditorEntityIconComponent": {
-                    "$type": "EditorEntityIconComponent",
-                    "Id": 10947917631917780305
-                },
-                "EditorEntitySortComponent": {
-                    "$type": "EditorEntitySortComponent",
-                    "Id": 10081747057036114660
-                },
-                "EditorInspectorComponent": {
-                    "$type": "EditorInspectorComponent",
-                    "Id": 4934314434261775928
-                },
-                "EditorLockComponent": {
-                    "$type": "EditorLockComponent",
-                    "Id": 8787453679488226970
-                },
-                "EditorOnlyEntityComponent": {
-                    "$type": "EditorOnlyEntityComponent",
-                    "Id": 7946910496259004675
-                },
-                "EditorPendingCompositionComponent": {
-                    "$type": "EditorPendingCompositionComponent",
-                    "Id": 10382800905557014186
-                },
-                "EditorVisibilityComponent": {
-                    "$type": "EditorVisibilityComponent",
-                    "Id": 13224346455689227063
-                },
-                "TransformComponent": {
-                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
-                    "Id": 16792052983936134903,
-                    "Parent Entity": "Entity_[1176639161715]",
-                    "Transform Data": {
-                        "Translate": [
-                            2.9892125129699707,
-                            -1.3900270462036133,
-                            1.7583112716674805
-                        ]
-                    }
-                }
-            }
-        },
         "Entity_[1176639161715]": {
             "Id": "Entity_[1176639161715]",
             "Name": "Atom Default Environment",
@@ -229,8 +107,7 @@
                     "Id": 5855590796136709437,
                     "Child Entity Order": [
                         "Entity_[566474727945]",
-                        "Entity_[978409679447]",
-                        "Entity_[11595049539299]"
+                        "Entity_[978409679447]"
                     ]
                 },
                 "Component_[9277695270015777859]": {
